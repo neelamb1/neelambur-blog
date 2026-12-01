@@ -19,8 +19,8 @@
   },
   "template": {
     "package": "@rathnasgala2/template",
-    "version": "4.23.0",
-    "integrity": "sha256:3dd126665bde01fda5dd9070b8367e3be9f6c1f06d675e8bb9619ce9a09b9b31",
+    "version": "4.24.0",
+    "integrity": "sha256:edc0f88f361c4bb2fb923e248f4abc4bca7f63e4f5b7b84ebf7986d1bf312272",
     "registry": "https://registry.npmjs.org/",
     "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0",
@@ -70,5 +70,5 @@
   ],
   "dependencies": [],
   "dependencyDag": [],
-  "lockDigest": "sha256:3a7374f16194f576e664b400238430f239ae223ff5b4d8615a0af5bd145d2d5f"
+  "lockDigest": "sha256:7722b59f20a611a041f1c0a90eb44d3248a6b0b10a6c005e1af5cb4a249e7b51"
 }
